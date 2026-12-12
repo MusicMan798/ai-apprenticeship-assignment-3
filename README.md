@@ -9,11 +9,11 @@ A simple, accessible, single-page portfolio that introduces me as an apprentice 
 
 ## Published website
 
-https://musicman798.github.io/AI-Apprenticeship-Assignment-3/
+https://github.com/MusicMan798/ai-apprenticeship-assignment-3
 
 ## How to open the project locally
 
-1. Download or clone the repository: `git clone https://github.com/MusicMan798/assignment-week-3.git`
+1. Download or clone the repository: `git clone https://github.com/MusicMan798/ai-apprenticeship-assignment-3.git`
 2. Open the project folder.
 3. Open `index.html` in a web browser.
 
