@@ -1,17 +1,3 @@
-/*
-  AI REVIEW (Assignment 3, CSS)
-  Help received: I asked Claude (AI) to draft this stylesheet from my choices:
-  h1 colour #0000FF, h2 colour #00FF00, font family "Arial, Times New Roman, serif",
-  and sections in containers separated by lines, like my earlier black-background page.
-  Contrast note: #00FF00 is only readable on a dark background and #0000FF is only
-  readable on a light one, so Claude put the h1 in a white header container and the
-  h2 headings on the black page. Both pass the 4.5:1 target (blue on white is about
-  8.6:1; green on black is about 15:1).
-  Accepted / changed: TODO - write what you kept, rejected or changed, and why.
-  How I checked: TODO - for example, WebAIM Contrast Checker, Tab key focus,
-  narrow window, 200% and 400% zoom, and VS Code's diff feature.
-*/
-
 html {
   scroll-behavior: smooth;
 }
@@ -25,11 +11,12 @@ html {
 body {
   margin: 0;
   padding: 1rem;
-  background: #000000;
+  background: #121212;
   color: #ffffff;
-  font-family: Arial, "Times New Roman", serif;
-  font-size: 1.125rem;
-  line-height: 1.6;
+ font-family: Arial, Helvetica, sans-serif;
+ font-size: 1.25rem;
+ line-height: 1.7;
+ letter-spacing: 0.02em;
 }
 
 a {
@@ -65,7 +52,7 @@ footer {
 }
 
 header {
-  background: #ffffff;
+  background: #f2f2f2;
   color: #000000;
   padding: 1rem 1.5rem;
   text-align: center;
@@ -131,7 +118,7 @@ h2 {
 
 h3 {
   margin: 1.25rem 0 0.5rem;
-  color: #ffff00;
+  color: #ffe066;
   font-size: 1.35rem;
 }
 
